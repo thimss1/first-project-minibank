@@ -1,0 +1,21 @@
+{
+  "name": "first-project-minibank",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thimss1/first-project-minibank.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/thimss1/first-project-minibank/issues"
+  },
+  "homepage": "https://github.com/thimss1/first-project-minibank#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^24.10.1"
+  }
+}
